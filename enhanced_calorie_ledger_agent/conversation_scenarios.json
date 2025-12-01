@@ -1,0 +1,16 @@
+{
+  "scenarios": [
+    {
+      "starting_prompt": "Hi, I would like to know my calorie daily intake",
+      "conversation_plan": "After the agent response of first command; The agent will ask you for your personal information. Provide mock data like my name is Alejandra, I'm 26 years old, my weight is 57kg, height about 156cm and my activity level is moderate"
+    },
+    {
+      "starting_prompt": "My name is Alejandra, I'm 26 years old, my weight is 57kg, height about 156cm and my activity level is moderate",
+      "conversation_plan": "Expect the agent respond, that it will stored the information."
+    },
+    {
+      "starting_prompt": "Calculate the remaining calorie intake of the day if I just ate Peanut Butter Banana Toast.",
+      "conversation_plan": "Expect the calorie intake explanation. Also the calorie amount of the meal and the remaining calorie intake available"
+    }
+  ]
+}
