@@ -1,1 +1,83 @@
+# -----------------------------
+# Python
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.sqlite
+*.db
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+.ENV/
+*.env
+.env
+.env.*
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# -----------------------------
+# Project-specific sensitive files
+# -----------------------------
+
+# Raw datasets
 raw_data/
+
+# ADK/Vertex AI configs
+*.jsonl
+*.evalset.json
+*.agent_engine_config.json
+*.evaluation.json
+*.execution.json
+*.session.json
+
+# Any hidden ADK or Vertex files
+.adk/
+*.yaml
+*.yml
+
+# Log files
+logs/
+*.log
+
+# Local credentials or keys
+credentials.json
+service_account.json
+key.json
+*credentials*
+*secret*
+*token*
+*.pem
+
+# System / IDE files
+.DS_Store
+*.swp
+*.swo
+.ipynb_checkpoints/
+
+# -----------------------------
+# OS and Editor cruft
+# -----------------------------
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# VSCode
+.vscode/
+
+# PyCharm / JetBrains
+.idea/
